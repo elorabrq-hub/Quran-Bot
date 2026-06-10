@@ -53,7 +53,9 @@ export default {
     let song;
 
     try {
-      song = await Song.from(url, url);
+ song = await Song.from(url, {
+  extractor: false
+});
     } catch (error: any) {
       console.error(error);
 
